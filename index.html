@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LitisKo - Firma de Abogados | Defensa Legal en Sincelejo, Sucre</title>
+    <meta name="description" content="Expertos en Derecho Penal, Laboral, Civil y Administrativo. Consulta gratuita. Defensa efectiva de tus derechos en Colombia.">
+    <meta name="keywords" content="abogados, defensa legal, derecho penal, derecho laboral, derecho civil, derecho administrativo, asesoría legal, Sincelejo, Sucre, abogado penalista, despido injusto, divorcio, custodia, sucesiones, contratos">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <!-- Header -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">LK</div>
+                <span>LitisKo</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li class="dropdown">
+                        <a href="#servicios">Servicios</a>
+                        <div class="dropdown-content">
+                            <a href="#penal">Penal</a>
+                            <a href="#laboral">Laboral</a>
+                            <a href="#familia">Familia</a>
+                            <a href="#civil">Civil</a>
+                            <a href="#administrativo">Administrativo</a>
+                            <a href="#otros-servicios">Otros</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#blog">Blog de Asesoría Legal</a>
+                        <div class="dropdown-content">
+                            <a href="#articulos">Artículos sobre temas legales actuales en Colombia</a>
+                            <a href="#guias">Guías prácticas ("Cómo actuar ante un despido injusto")</a>
+                            <a href="#analisis">Análisis de reformas legales recientes</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#sobre-nosotros">Sobre Nosotros</a>
+                        <div class="dropdown-content">
+                            <a href="#biografias">Biografías detalladas de los abogados</a>
+                            <a href="#credenciales">Credenciales académicas y certificaciones</a>
+                            <a href="#filosofia">Filosofía del bufete y valores</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#recursos">Recursos Gratuitos</a>
+                        <div class="dropdown-content">
+                            <a href="#plantillas">Plantillas de documentos legales</a>
+                            <a href="#checklist">Checklist ("Documentos necesarios para divorcio")</a>
+                            <a href="#guias-pdf">Guías descargables en PDF</a>
+                        </div>
+                    </li>
+                </ul>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menú">
+                        <i class="fas fa-bars"></i>
+                    </button>
+            </nav>
+        </div>
+    </div>
+</header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-container" id="mobileMenuContainer">
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul class="mobile-menu-links">
+                <li><a href="#penal" onclick="closeMobileMenu()">Penal</a></li>
+                <li><a href="#laboral" onclick="closeMobileMenu()">Laboral</a></li>
+                <li><a href="#familia" onclick="closeMobileMenu()">Familia</a></li>
+                <li><a href="#civil" onclick="closeMobileMenu()">Civil</a></li>
+                <li><a href="#administrativo" onclick="closeMobileMenu()">Administrativo</a></li>
+                <li><a href="#otros-servicios" onclick="closeMobileMenu()">Otros Servicios</a></li>
+                <li><a href="#" onclick="openModal(); closeMobileMenu()">Consulta Gratuita</a></li>
+            </ul>
+        </div>
+    </div>
+    
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: url(img/humilde.jpg); background-size: cover; background-position: center;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Defensa y Asesoría Legal Integral</h1>
+                <p>Expertos en Derecho Penal, Laboral, Civil y más. Protegemos tus derechos con experiencia y compromiso.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="openModal()">Consulta Gratuita</button>
+                    <a href="#penal" class="btn btn-secondary">Nuestros Servicios</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Process -->
+    <section class="work-process">
+        <div class="container">
+            <h2 class="section-title">Nuestro Proceso de Trabajo</h2>
+            <div class="process-container">
+                <div class="process-card">
+                    <div class="process-number">1</div>
+                    <h3>Consulta Inicial</h3>
+                    <p>Evaluamos tu caso en una primera consulta gratuita para entender tu situación y ofrecerte la mejor solución legal.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">2</div>
+                    <h3>Análisis Profundo</h3>
+                    <p>Estudiamos a fondo tu caso, revisamos documentación y determinamos la estrategia legal más adecuada.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">3</div>
+                    <h3>Plan de Acción</h3>
+                    <p>Te presentamos un plan claro con pasos a seguir, plazos estimados y estructura de honorarios.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">4</div>
+                    <h3>Representación Legal</h3>
+                    <p>Nos encargamos de todo el proceso legal, manteniéndote informado en cada etapa importante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas -->
+    <section class="practice-areas" id="practice-areas">
+        <div class="container">
+            <h2 class="section-title">Áreas de Práctica</h2>
+            <div class="practice-grid">
+                
+                <!-- Derecho Penal -->
+                <div class="practice-card" id="penal">
+                    <div class="practice-header" onclick="togglePractice('penal-content')">
+                        <div class="practice-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <div class="practice-info">
+                            <h3 class="practice-title">Derecho Penal</h3>
+                            <p class="practice-subtitle">Defensa integral en procesos penales</p>
+                        </div>
+                        <button class="practice-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <div class="practice-content" id="penal-content">
+                        <div class="practice-details">
+                            <div class="practice-services">
+                                <div class="service-item">
+                                    <h4>Defensa Penal</h4>
+                                    <p>Representación en delitos contra la vida, integridad, libertad y patrimonio</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Procesos Investigativos</h4>
+                                    <p>Acompañamiento desde la indagación hasta el juicio oral</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Medidas Cautelares</h4>
+                                    <p>Solicitud de libertad provisional y sustitución de medidas</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Recursos y Apelaciones</h4>
+                                    <p>Impugnación de decisiones judiciales en todas las instancias</p>
+                                </div>
+                            </div>
+                            <div class="practice-cta">
+                                <a href="#" class="btn" onclick="openModal('penal')">Solicitar Asesoría Penal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Derecho Laboral -->
+                <div class="practice-card" id="laboral">
+                    <div class="practice-header" onclick="togglePractice('laboral-content')">
+                        <div class="practice-icon"><i class="fa-solid fa-handshake"></i></div>
+                        <div class="practice-info">
+                            <h3 class="practice-title">Derecho Laboral</h3>
+                            <p class="practice-subtitle">Protección de derechos laborales</p>
+                        </div>
+                        <button class="practice-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <div class="practice-content" id="laboral-content">
+                        <div class="practice-details">
+                            <div class="practice-services">
+                                <div class="service-item">
+                                    <h4>Despidos y Terminación</h4>
+                                    <p>Defensa en despidos injustos y liquidaciones laborales</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Contratos Laborales</h4>
+                                    <p>Elaboración y revisión de contratos de trabajo</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Acoso Laboral</h4>
+                                    <p>Denuncia y defensa en casos de acoso en el trabajo</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Seguridad Social</h4>
+                                    <p>Reclamaciones ante EPS, ARL y fondos de pensiones</p>
+                                </div>
+                            </div>
+                            <div class="practice-cta">
+                                <a href="#" class="btn" onclick="openModal('laboral')">Agendar Consulta Laboral</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Derecho de Familia -->
+                <div class="practice-card" id="familia">
+                    <div class="practice-header" onclick="togglePractice('familia-content')">
+                        <div class="practice-icon"><i class="fa-solid fa-people-roof"></i></div>
+                        <div class="practice-info">
+                            <h3 class="practice-title">Derecho de Familia</h3>
+                            <p class="practice-subtitle">Asuntos familiares y patrimoniales</p>
+                        </div>
+                        <button class="practice-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <div class="practice-content" id="familia-content">
+                        <div class="practice-details">
+                            <div class="practice-services">
+                                <div class="service-item">
+                                    <h4>Divorcio y Separación</h4>
+                                    <p>Procesos de divorcio consensual y contencioso</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Custodia de Menores</h4>
+                                    <p>Regulación de visitas y custodia compartida</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Alimentos</h4>
+                                    <p>Fijación y revisión de cuotas alimentarias</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Sucesiones</h4>
+                                    <p>Procesos sucesorales y partición de bienes</p>
+                                </div>
+                            </div>
+                            <div class="practice-cta">
+                                <a href="#" class="btn" onclick="openModal('familia')">Consultar Derecho de Familia</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Derecho Civil -->
+                <div class="practice-card" id="civil">
+                    <div class="practice-header" onclick="togglePractice('civil-content')">
+                        <div class="practice-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <div class="practice-info">
+                            <h3 class="practice-title">Derecho Civil</h3>
+                            <p class="practice-subtitle">Contratos, responsabilidad y patrimonial</p>
+                        </div>
+                        <button class="practice-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <div class="practice-content" id="civil-content">
+                        <div class="practice-details">
+                            <div class="practice-services">
+                                <div class="service-item">
+                                    <h4>Contratos</h4>
+                                    <p>Elaboración, revisión y cumplimiento de contratos civiles</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Responsabilidad Civil</h4>
+                                    <p>Reclamaciones por daños y perjuicios</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Propiedad Horizontal</h4>
+                                    <p>Conflictos en conjuntos residenciales y edificios</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Tutela y Curatela</h4>
+                                    <p>Procesos de incapacitación y protección</p>
+                                </div>
+                            </div>
+                            <div class="practice-cta">
+                                <a href="#" class="btn" onclick="openModal('civil')">Asesoría en Derecho Civil</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Derecho Administrativo -->
+                <div class="practice-card" id="administrativo">
+                    <div class="practice-header" onclick="togglePractice('admin-content')">
+                        <div class="practice-icon"><i class="fa-solid fa-landmark"></i></div>
+                        <div class="practice-info">
+                            <h3 class="practice-title">Derecho Administrativo</h3>
+                            <p class="practice-subtitle">Relaciones con el Estado</p>
+                        </div>
+                        <button class="practice-toggle"><i class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <div class="practice-content" id="admin-content">
+                        <div class="practice-details">
+                            <div class="practice-services">
+                                <div class="service-item">
+                                    <h4>Contencioso Administrativo</h4>
+                                    <p>Demandas contra entidades públicas</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Licitaciones</h4>
+                                    <p>Asesoría en procesos de contratación pública</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Sanciones Administrativas</h4>
+                                    <p>Defensa en procesos sancionatorios</p>
+                                </div>
+                                <div class="service-item">
+                                    <h4>Derechos de Petición</h4>
+                                    <p>Elaboración y seguimiento de peticiones oficiales</p>
+                                </div>
+                            </div>
+                            <div class="practice-cta">
+                                <a href="#" class="btn" onclick="openModal('administrativo')">Consultar Derecho Administrativo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Services -->
+    <section class="other-services" id="otros-servicios">
+        <div class="container">
+            <h2 class="section-title">Otros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-file-contract"></i></div>
+                    <h3>Escritos Judiciales</h3>
+                    <p>Elaboración profesional de demandas, recursos y escritos procesales</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-handshake-simple"></i></div>
+                    <h3>Mediación y Conciliación</h3>
+                    <p>Resolución alternativa de conflictos fuera del ámbito judicial</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-arrows-turn-to-dots"></i></div>
+                    <h3>Turno de Oficio</h3>
+                    <p>Defensa pública en casos penales y representación oficial</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Derecho en Salud</h3>
+                    <p>Tutelas contra EPS, reclamaciones médicas y seguridad social</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-car"></i></div>
+                    <h3>Derecho de Tránsito</h3>
+                    <p>Comparendos, recursos y procesos de tránsito</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                    <h3>Derecho Comercial</h3>
+                    <p>Constitución de sociedades, contratos comerciales y reestructuraciones</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <h3>Derecho Tributario</h3>
+                    <p>Procesos fiscales, registro de marcas y derecho aduanero</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3>Acciones Populares</h3>
+                    <p>Defensa de derechos colectivos y del medio ambiente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que Dicen Nuestros Clientes</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "El equipo de LitisKo manejó mi caso de despido injustificado con profesionalismo y empatía. Obtuvieron una indemnización mayor de lo esperado."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">M</div>
+                        <div class="author-info">
+                            <h4>María Rodríguez</h4>
+                            <p>Caso Laboral</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Gracias a su defensa en mi caso penal, lograron demostrar mi inocencia. Su atención personalizada y dedicación fueron fundamentales."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">J</div>
+                        <div class="author-info">
+                            <h4>Juan Pérez</h4>
+                            <p>Caso Penal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Resolver la herencia familiar fue complicado, pero los abogados de LitisKo guiaron el proceso con sensibilidad y experiencia. Altamente recomendados."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">C</div>
+                        <div class="author-info">
+                            <h4>Carlos Gómez</h4>
+                            <p>Caso de Familia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Info -->
+    <section class="pricing-info">
+        <div class="container">
+            <h2 class="section-title">Honorarios Transparentes</h2>
+            <div class="pricing-content">
+                <p>Entendemos que los costos legales son una preocupación. Trabajamos con honorarios claros y competitivos adaptados a cada caso.</p>
+                
+                <div class="pricing-features">
+                    <div class="pricing-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Consultas Iniciales Gratuitas</h3>
+                            <p>Primera evaluación de tu caso sin costo</p>
+                        </div>
+                    </div>
+                    <div class="pricing-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Honorarios Fijos</h3>
+                            <p>Para casos sencillos con alcance definido</p>
+                        </div>
+                    </div>
+                    <div class="pricing-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Honorarios por Hora</h3>
+                            <p>Para casos complejos que requieren más tiempo</p>
+                        </div>
+                    </div>
+                    <div class="pricing-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Contingencia</h3>
+                            <p>Solo pagas si ganamos tu caso (disponible para ciertos tipos de casos)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <p>Recibirás un acuerdo de honorarios detallado antes de comenzar cualquier trabajo, sin cargos ocultos.</p>
+                <button class="btn btn-primary" onclick="openModal()" style="margin-top: 20px;">Consultar Honorarios</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Cuánto cuesta una consulta inicial?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>La consulta inicial es completamente gratuita. En esta reunión evaluaremos tu caso y te diremos si podemos ayudarte, así como los posibles costos involucrados.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Cuánto tiempo toma resolver un caso legal?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>El tiempo varía según la complejidad del caso, el área legal y los trámites requeridos. En la consulta inicial te daremos una estimación más precisa para tu situación específica.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Qué documentos debo llevar a la primera consulta?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Te recomendamos traer cualquier documento relacionado con tu caso: citaciones, contratos, comunicaciones, pruebas, etc. Mientras más información nos proveas, mejor podremos evaluar tu situación.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Trabajan con casos de otras ciudades?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, representamos clientes en todo el territorio nacional. Muchos trámites pueden realizarse de forma remota, aunque algunos procedimientos podrían requerir presencia física en ciertas etapas.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>¿Qué pasa si no puedo pagar los honorarios completos?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ofrecemos planes de pago flexibles para adaptarnos a tu situación financiera. En casos calificados, también trabajamos bajo el modelo de contingencia (solo pagas si ganamos).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>¿Necesitas Asesoría Legal?</h2>
+            <p>Contacta con nuestros expertos y recibe la mejor defensa jurídica para tu caso</p>
+            <button class="btn btn-primary" onclick="openModal()">Agenda tu Consulta</button>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+57 300 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@litisko.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Colombia</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Lun-Vie: 8am - 6pm</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 LitisKo - Firma de Abogados. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+<div class="modal" id="contactModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Déjanos tus datos para agendar tu consulta legal</h2>
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+        </div>
+        <p style="margin: 0 0 1rem 0; font-size: 0.95rem;">
+            Completa el siguiente formulario y uno de nuestros asesores se pondrá en contacto contigo a través de correo electrónico o WhatsApp para coordinar una cita con el especialista legal adecuado.
+        </p>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Nombres y apellidos *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Número de celular *</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="whatsapp">¿Tu número tiene WhatsApp? *</label>
+                <select id="whatsapp" name="whatsapp" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="sí">Sí</option>
+                    <option value="no">No</option>
+                </select>
+            </div>
+
+            <div class="form-group custom-checkbox">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    Acepto los <a href="/terminos" target="_blank">términos y condiciones</a>. Autorizo ser contactado por correo o WhatsApp para brindarme información legal y gestionar la cita con un especialista.
+                </label>
+           </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar</button>
+        </form>
+    </div>
+</div>
+ 
+
+    <a href="https://wa.me/573001234567?text=Hola,%20me%20interesa%20obtener%20más%20información%20sobre%20sus%20servicios%20legales" class="cta-button" target="_blank" aria-label="Contactar por WhatsApp">
+        <div class="whatsapp-tooltip">Contáctanos</div>
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Functionality
+        function toggleMobileMenu() {
+            const container = document.getElementById('mobileMenuContainer');
+            const menu = document.getElementById('mobileMenu');
+            container.classList.toggle('active');
+            setTimeout(() => menu.classList.toggle('active'), 10);
+        }
+        
+        function closeMobileMenu() {
+            const container = document.getElementById('mobileMenuContainer');
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.remove('active');
+            setTimeout(() => container.classList.remove('active'), 300);
+        }
+        
+        document.getElementById('mobileMenuToggle').addEventListener('click', toggleMobileMenu);
+        document.getElementById('mobileMenuClose').addEventListener('click', closeMobileMenu);
+        document.getElementById('mobileMenuOverlay').addEventListener('click', closeMobileMenu);
+        
+        // Header scroll behavior
+        let lastScrollTop = 0;
+        const header = document.getElementById('header');
+        
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.classList.add('hidden');
+            } else {
+                header.classList.remove('hidden');
+            }
+            
+            lastScrollTop = scrollTop;
+            updateActiveNavLink();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = header.offsetHeight;
+                    const targetPosition = target.offsetTop - headerHeight - 20;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Update active navigation link
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section[id], .practice-card[id]');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - header.offsetHeight - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Toggle practice area content
+        function togglePractice(contentId) {
+            const content = document.getElementById(contentId);
+            const toggle = content.previousElementSibling.querySelector('.practice-toggle');
+            
+            document.querySelectorAll('.practice-content').forEach(item => {
+                if (item.id !== contentId) {
+                    item.classList.remove('active');
+                    item.previousElementSibling.querySelector('.practice-toggle').classList.remove('active');
+                }
+            });
+            
+            content.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        // Modal functions
+        function openModal(area = '') {
+            const modal = document.getElementById('contactModal');
+            const areaSelect = document.getElementById('area');
+            
+            // <-- SAFE CHECK: only set value if the #area element exists
+            if (area && areaSelect) {
+                areaSelect.value = area;
+            }
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => {
+                const nameEl = document.getElementById('name');
+                if (nameEl) nameEl.focus();
+            }, 300);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        document.getElementById('contactModal').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) closeModal();
+        });
+
+        // Handle form submission
+        document.getElementById('contactForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const form = e.currentTarget;
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+
+            submitBtn.textContent = 'Enviando...';
+            submitBtn.disabled = true;
+
+            // Recoger valores
+            const name = (form.querySelector('#name')?.value || '').trim();
+            const email = (form.querySelector('#email')?.value || '').trim();
+            let phone = (form.querySelector('#phone')?.value || '').trim();
+            const whatsapp = (form.querySelector('#whatsapp')?.value || '').trim();
+            const termsChecked = !!form.querySelector('#terms')?.checked;
+
+            // Normalizar teléfono: quitar todo lo que no sea dígito y asegurarse prefijo 57 (Colombia)
+            let phoneClean = phone.replace(/\D/g, '');
+            if (phoneClean && !phoneClean.startsWith('57')) {
+                phoneClean = '57' + phoneClean;
+            }
+            // Construir mensaje legible para Telegram
+            const messageLines = [
+                '📩 *Nueva consulta web*',
+                `*Nombre:* ${name || '-'}`,
+                `*Email:* ${email || '-'}`,
+                `*Teléfono:* ${phoneClean ? '+' + phoneClean : '-'}`,
+                `*WhatsApp:* ${whatsapp || '-'}`,
+                `*Aceptó términos:* ${termsChecked ? 'Sí' : 'No'}`,
+                `*Fuente:* Sitio web - Consulta Gratuita`
+            ];
+            const message = messageLines.join('\n');
+
+            // try {
+            //     // ===== RECOMENDADO: enviar al endpoint del servidor que reenvía a Telegram (mejor seguridad) =====
+            //     // El servidor debe recibir { message } y hacer la llamada a Telegram Bot API con token seguro.
+            //     const resp = await fetch('/send-telegram', {
+            //         method: 'POST',
+            //         headers: { 'Content-Type': 'application/json' },
+            //         body: JSON.stringify({ message, name, email, phone: phoneClean, whatsapp, termsChecked })
+            //     });
+
+            //     if (!resp.ok) {
+            //         throw new Error('Error en el envío al servidor. Código: ' + resp.status);
+            //     }
+
+            //     // Si necesitas mostrar confirmación
+            //     alert('¡Gracias por tu consulta! Te contactaremos pronto.');
+            //     closeModal();
+            //     form.reset();
+            // } catch (err) {
+            //     console.error('Error enviando a Telegram (vía proxy):', err);
+
+            //     // Si falla el proxy, puedes decidir mostrar mensaje al usuario o intentar un método alternativo.
+            //     // Aquí mostramos el mismo mensaje al usuario y restauramos el botón.
+            //     alert('¡Gracias por tu consulta! Ocurrió un inconveniente al enviar la notificación, pero recibimos tu solicitud y te contactaremos pronto.');
+            //     closeModal();
+            //     form.reset();
+            // } finally {
+            //     submitBtn.textContent = originalText;
+            //     submitBtn.disabled = false;
+            // }
+
+            /* 
+            ===== ALTERNATIVA NO RECOMENDADA: envío directo al Bot API desde el navegador =====
+            // WARNING: NO RECOMENDADO porque:
+            // 1) Expones el token del bot en el front-end (cualquiera puede verlo).
+            // 2) Muchas veces falla por CORS (el api.telegram.org no siempre permite peticiones CORS desde el navegador).
+            // Si aún quieres intentarlo (bajo tu responsabilidad), reemplaza BOT_TOKEN y CHAT_ID y descomenta:
+
+            // try {
+            //     const BOT_TOKEN = 'TU_BOT_TOKEN_AQUI'; // <-- NO PONER en producción
+            //     const CHAT_ID = 'TU_CHAT_ID_AQUI';
+            //     const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+            //     const respDirect = await fetch(url, {
+            //         method: 'POST',
+            //         headers: { 'Content-Type': 'application/json' },
+            //         body: JSON.stringify({ chat_id: CHAT_ID, text: message, parse_mode: 'Markdown' })
+            //     });
+            //     if (!respDirect.ok) throw new Error('Telegram API error: ' + respDirect.status);
+            //     alert('¡Gracias por tu consulta! Te contactaremos pronto.');
+            //     closeModal();
+            //     form.reset();
+            // } catch (err) {
+            //     console.error('Error al enviar directamente a Telegram:', err);
+            //     alert('Ocurrió un error al notificar, por favor inténtalo de nuevo más tarde.');
+            // }
+
+            */
+        });
+
+        // FAQ toggle functionality
+        function toggleFaq(element) {
+            const answer = element.nextElementSibling;
+            const isActive = element.classList.contains('active');
+            
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.classList.remove('active');
+                question.nextElementSibling.classList.remove('active');
+            });
+            
+            if (!isActive) {
+                element.classList.add('active');
+                answer.classList.add('active');
+            }
+        }
+
+        // Initialize animations on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('loaded');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            updateActiveNavLink();
+            document.querySelectorAll('.loading').forEach(el => {
+                setTimeout(() => el.classList.add('loaded'), 100);
+            });
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+    
+    <!-- <script>
+  const formulario = document.getElementById('contactForm');
+
+  formulario.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const datos = new FormData(formulario);
+    const objeto = {};
+
+    datos.forEach((valor, clave) => {
+      if (clave === 'phone') {
+        // Limpiar el número: eliminar espacios, guiones, paréntesis, etc.
+        let numeroLimpio = valor.replace(/\D/g, '');
+
+        // Agregar el prefijo 57 si no está presente
+        if (!numeroLimpio.startsWith('57')) {
+          numeroLimpio = '57' + numeroLimpio;
+        }
+
+        objeto[clave] = numeroLimpio;
+      } else {
+        objeto[clave] = valor;
+      }
+    });
+
+    fetch('https://whatsapp-n8n.b0qnpr.easypanel.host/webhook/411c87f2-70af-4123-ad4e-81e1d596f3dd', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(objeto)
+    })
+    .then(respuesta => {
+      if (!respuesta.ok) throw new Error("Error al enviar datos");
+      return respuesta.text();
+    })
+    .then(data => {
+      
+      formulario.reset();
+    })
+    .catch(error => {
+      
+      console.error(error);
+    });
+  });
+</script> -->
+
+</body>
+</html>
